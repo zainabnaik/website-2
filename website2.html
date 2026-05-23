@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Bella Ristorante</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff8f0;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #b03a2e, #f7c6b3);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 3rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      margin: 0;
+      max-width: 640px;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: 1.1rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 16px 0;
+      background: #fff4ee;
+      border-bottom: 1px solid #e9d0c3;
+    }
+    nav a {
+      color: #7c271f;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .section-title h2 {
+      margin: 0;
+      font-size: 2.4rem;
+      color: #8a342f;
+    }
+    .section-title p {
+      margin: 10px auto 0;
+      max-width: 600px;
+      color: #6b4a3f;
+    }
+    .grid {
+      display: grid;
+      gap: 24px;
+    }
+    .portfolio-item,
+    .menu-item,
+    .feature-card {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    }
+    .portfolio-item img,
+    .feature-card img {
+      width: 100%;
+      display: block;
+    }
+    .portfolio-item .content,
+    .menu-item .content,
+    .feature-card .content {
+      padding: 20px;
+    }
+    .portfolio-item h3,
+    .menu-item h3,
+    .feature-card h3 {
+      margin: 0 0 10px;
+      color: #8a342f;
+      font-size: 1.3rem;
+    }
+    .portfolio-item p,
+    .menu-item p,
+    .feature-card p {
+      margin: 0;
+      color: #5c463e;
+      line-height: 1.6;
+    }
+    .portfolio-grid {
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .menu-grid {
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .feature-list {
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    .cta {
+      background: #f7c6b3;
+      border-radius: 18px;
+      padding: 30px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .cta h3 {
+      margin: 0 0 10px;
+      color: #7c271f;
+    }
+    .cta button {
+      border: none;
+      background: #b03a2e;
+      color: white;
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      color: #7a5b52;
+      background: #fff4ee;
+      border-top: 1px solid #e9d0c3;
+    }
+    @media (max-width: 640px) {
+      header h1 {
+        font-size: 2.5rem;
+      }
+      nav {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>La Bella Ristorante</h1>
+    <p>Discover handcrafted Italian flavors, seasonal cuisine, and an elegant dining experience curated for every occasion.</p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="container">
+    <div class="section-title">
+      <h2>About Our Restaurant</h2>
+      <p>Authentic ingredients, modern presentation, and warm hospitality come together to create memorable meals for dinner, celebrations, and intimate gatherings.</p>
+    </div>
+    <div class="feature-list grid">
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80" alt="Elegant dining table" />
+        <div class="content">
+          <h3>Elegant Ambiance</h3>
+          <p>Enjoy a refined atmosphere with soft lighting and detailed design that complements every course.</p>
+        </div>
+      </article>
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Chef plating" />
+        <div class="content">
+          <h3>Seasonal Menu</h3>
+          <p>Our chefs refresh the menu regularly to highlight the freshest local produce and premium meats.</p>
+        </div>
+      </article>
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Wine glasses" />
+        <div class="content">
+          <h3>Curated Wine List</h3>
+          <p>We pair every dish with carefully selected wines, from crisp whites to rich reds.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="portfolio" class="container">
+    <div class="section-title">
+      <h2>Our Portfolio</h2>
+      <p>Explore beautiful dishes and styled tables from recent events, showcasing our commitment to flavor and presentation.</p>
+    </div>
+    <div class="portfolio-grid grid">
+      <article class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Gourmet plate" />
+        <div class="content">
+          <h3>Signature Entrée</h3>
+          <p>A perfectly balanced dish featuring tender protein, seasonal vegetables, and a rich sauce.</p>
+        </div>
+      </article>
+      <article class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1529692236671-f1f6d8b8a0f8?auto=format&fit=crop&w=800&q=80" alt="Dessert" />
+        <div class="content">
+          <h3>Decadent Desserts</h3>
+          <p>Delight in artisanal desserts crafted with fresh fruit, chocolate, and house-made pastries.</p>
+        </div>
+      </article>
+      <article class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1528731708534-816fe59f90d8?auto=format&fit=crop&w=800&q=80" alt="Restaurant interior" />
+        <div class="content">
+          <h3>Private Dining</h3>
+          <p>Host private events in a cozy, beautifully appointed space tailored for special celebrations.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="menu" class="container">
+    <div class="section-title">
+      <h2>Featured Menu</h2>
+      <p>Sample the dishes that define our restaurant, from house specialties to chef-selected seasonal plates.</p>
+    </div>
+    <div class="menu-grid grid">
+      <article class="menu-item">
+        <div class="content">
+          <h3>Truffle Mushroom Risotto</h3>
+          <p>Arborio rice cooked with wild mushrooms, Parmesan, and white truffle oil.</p>
+        </div>
+      </article>
+      <article class="menu-item">
+        <div class="content">
+          <h3>Grilled Sea Bass</h3>
+          <p>Fresh sea bass with lemon-herb butter and seasonal vegetables.</p>
+        </div>
+      </article>
+      <article class="menu-item">
+        <div class="content">
+          <h3>Housemade Pappardelle</h3>
+          <p>Wide ribbons of pasta tossed in a slow-braised lamb ragu and Parmesan.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="container">
+    <div class="section-title">
+      <h2>Reserve Your Table</h2>
+      <p>Contact us to book a table, enjoy a private event, or ask about our chef's tasting experiences.</p>
+    </div>
+    <div class="cta">
+      <h3>Ready to dine with us?</h3>
+      <p>Email: reservations@labellaristorante.com | Phone: (555) 123-4567</p>
+      <button>Book a Table</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>La Bella Ristorante • Fresh ingredients • Crafted with care</p>
+  </footer>
+</body>
+</html>
